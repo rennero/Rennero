@@ -1,24 +1,13 @@
 
-<h2 align="left">Hi 👋! I'm Rara (Ren)</h2>
-
-<p align="left">
-  Informatics Engineering student | Tech Enthusiast | Cybersecurity Learner
-</p>
-
-<img align="right"
-     width="180"
-     height="180"
-     src="https://github.com/user-attachments/assets/14ab9f27-2fb2-4078-beda-812e5589c160"
-     alt="Animated Flower GIF" />
-
-###
-
-<h3 align="left">📊 GitHub Stats</h3>
-
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=rennero&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rennero&layout=compact&theme=tokyonight&hide_border=true" height="150" />
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=600&color=F75C7E&width=550&lines=Hi+%F0%9F%91%8B!+I'm+Rara+(Ren);Welcome+to+my+GitHub!" alt="Typing SVG" />
 </div>
+
+<img align="right" width="220" src="./ren_ascii_typing.gif" alt="ASCII Animation" />
+
+I'm an Informatics Engineering student who loves exploring technology, programming, and cybersecurity.
+
+<br clear="right"/>
 
 ###
 
@@ -45,12 +34,9 @@
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="35" />
   </a>
   <a href="https://linkedin.com/in/tiara-ayu-wulandari-96084b381">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="35" />
+    <img align="right"
+     width="220"
+     src="./ren_ascii_typing_red.gif"
+     alt="Red ASCII Animation" />
   </a>
-</div>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rennero&theme=tokyo-night&hide_border=true" width="100%" />
 </div>
