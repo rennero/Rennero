@@ -1,13 +1,19 @@
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=600&color=F75C7E&width=550&lines=Hi+%F0%9F%91%8B!+I'm+Rara+(Ren);Welcome+to+my+GitHub!" alt="Typing SVG" />
-</div>
+<table>
+  <tr>
+    <td width="72%" valign="middle">
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=600&color=FF4B63&width=480&lines=Hi+%F0%9F%91%8B!+I'm+Rara+(Ren);Welcome+to+my+GitHub!" alt="Typing SVG" />
+  <p>
+        I'm an Informatics Engineering student who loves exploring technology, programming, and cybersecurity.
+      </p>
+    </td>
+    <td width="28%" align="center" valign="middle">
+      <img src="./ren_ascii_typing_red.gif" width="130" alt="Red ASCII Animation" />
+    </td>
+    
+  </tr>
+</table>
 
-<img align="right" width="220" src="./ren_ascii_typing.gif" alt="ASCII Animation" />
-
-I'm an Informatics Engineering student who loves exploring technology, programming, and cybersecurity.
-
-<br clear="right"/>
 
 ###
 
