@@ -3,11 +3,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=1000&color=FF4B63&width=550&lines=Hi+%F0%9F%91%8B!+I'm+Rara+(Ren)" alt="Typing SVG" />
 </h2>
 
+<img align="right" width="115" src="./ren_ascii_typing_red_ultrafast.gif" alt="ASCII Animation" />
+
 <p>
   Informatics Engineering student who loves exploring technology, programming, and cybersecurity.
 </p>
-
-<img align="right" width="190" src="./ren_ascii_typing_red_ultrafast.gif" alt="ASCII Animation" />
 
 ### 💻 Tech Stack
 
