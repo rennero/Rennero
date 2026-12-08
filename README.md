@@ -7,7 +7,7 @@
   Informatics Engineering student who loves exploring technology, programming, and cybersecurity.
 </p>
 
-<img align="right" width="155" src="./ren_ascii_typing_red_ultrafast.gif" alt="ASCII Animation" />
+<img align="right" width="190" src="./ren_ascii_typing_red_ultrafast.gif" alt="ASCII Animation" />
 
 ### 💻 Tech Stack
 
