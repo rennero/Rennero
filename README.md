@@ -9,10 +9,6 @@
      alt="ASCII Animation"
      hspace="100" />
 
-<p>
-  Informatics Engineering student who loves exploring technology, programming, and cybersecurity.
-</p>
-
 ### 💻 Tech Stack
 
 <div align="left">
