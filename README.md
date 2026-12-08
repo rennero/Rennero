@@ -1,15 +1,13 @@
 
-<p>
+<h2>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=1000&color=FF4B63&width=550&lines=Hi+%F0%9F%91%8B!+I'm+Rara+(Ren)" alt="Typing SVG" />
-</p>
+</h2>
 
 <p>
   Informatics Engineering student who loves exploring technology, programming, and cybersecurity.
 </p>
 
-<br>
-
-<img align="right" width="115" src="./ren_ascii_typing_red_ultrafast.gif" alt="Red ASCII Animation" />
+<img align="right" width="155" src="./ren_ascii_typing_red_ultrafast.gif" alt="ASCII Animation" />
 
 ### 💻 Tech Stack
 
