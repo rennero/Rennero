@@ -15,7 +15,7 @@
      width="115"
      src="./ren_ascii_typing_red_ultrafast.gif"
      alt="ASCII Animation"
-     hspace="550" />
+     hspace="300" />
      
 ### 💻 Tech Stack
 
