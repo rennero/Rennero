@@ -3,12 +3,20 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=1000&color=FF4B63&width=550&lines=Hi+%F0%9F%91%8B!+I'm+Rara+(Ren)" alt="Typing SVG" />
 </h2>
 
+
+
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=3000&pause=1500&color=FFFFFF&center=false&vCenter=true&width=800&height=50&lines=Into+cyber+stuff%2C+coding%2C+and+figuring+things+out." alt="White Pixel Bio" />
+</p>
+
+
+
 <img align="right"
-     width="220"
+     width="115"
      src="./ren_ascii_typing_red_ultrafast.gif"
-     alt="ASCII Animation" />
-
-
+     alt="ASCII Animation"
+     hspace="550" />
+     
 ### 💻 Tech Stack
 
 <div align="left">
