@@ -40,9 +40,5 @@
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="35" />
   </a>
   <a href="https://linkedin.com/in/tiara-ayu-wulandari-96084b381">
-    <img align="right"
-     width="220"
-     src="./ren_ascii_typing_red.gif"
-     alt="Red ASCII Animation" />
   </a>
 </div>
