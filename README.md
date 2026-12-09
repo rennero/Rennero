@@ -4,7 +4,7 @@
 </h2>
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=3000&pause=1500&color=FFFFFF&center=false&vCenter=true&width=800&height=50&lines=too+many+tabs%2C+not+enough+brain+cells." alt="White Pixel Bio" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=3000&pause=1500&color=FFFFFF&center=false&vCenter=true&width=800&height=50&lines=no+thoughts%2C+just+random+commits." alt="White Pixel Bio" />
 </p>
 
 <img align="right"
